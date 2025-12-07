@@ -1,0 +1,13 @@
+# Fichiers de compilation et dossiers de sortie
+/target/
+/bin/
+
+# Fichiers et dossiers d'IDE (ex: Eclipse, IntelliJ)
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+
+# Logs et autres fichiers temporaires
+*.log
